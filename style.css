@@ -1,0 +1,102 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f3f3f3;
+  color: #333;
+  text-align:justify;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #2c2c2c;
+  color: #fff;
+  padding: 20px;
+  text-align: justify;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Banner */
+.banner {
+  background-color: #ffcc00;
+  padding: 30px;
+  text-align: justify;
+}
+
+.banner h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.banner p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+  font-size: 1.1em;
+}
+
+/* Produtos */
+.produtos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+}
+
+.produto {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+}
+
+.produto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.produto h3 {
+  margin: 10px 0;
+}
+
+.produto p {
+  font-weight: bold;
+  color: #e53935;
+}
+
+/* Rodapé */
+footer {
+  background-color: #2c2c2c;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
